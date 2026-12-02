@@ -27,7 +27,8 @@
  inhibit-startup-screen t
  indent-tabs-mode t
  require-final-newline t
- tramp-use-connection-share nil)
+ tramp-use-connection-share nil
+ split-height-threshold nil)
 
 ;;; Custom exit
 (defalias 'yes-or-no-p 'y-or-n-p)
