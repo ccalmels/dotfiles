@@ -21,9 +21,6 @@
 ;;; Aspect
 (menu-bar-mode -1)
 
-;;; Mouse support
-(xterm-mouse-mode t)
-
 (setq-default
  gdb-many-windows t
  column-number-mode t
