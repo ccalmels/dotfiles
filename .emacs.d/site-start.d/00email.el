@@ -11,11 +11,10 @@
     (mu4e-compose-context-policy 'ask-if-none)
     (mu4e-context-policy 'pick-first)
     (mu4e-update-interval 1800)
-    (mu4e-maildir-shortcuts
-     '((:maildir "/free/Archive" :key ?f)
-       (:maildir "/hotmail/Archivage" :key ?h)))
     (mu4e-use-fancy-chars t)
     (mail-user-agent 'mu4e-user-agent)
+    (mu4e-trash-without-flag t)
+    (read-mail-command 'mu4e)
     (message-kill-buffer-on-exit t)
     (message-send-mail-function 'smtpmail-send-it)
     (smtpmail-stream-type 'starttls)
