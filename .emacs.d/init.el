@@ -27,9 +27,7 @@
  inhibit-startup-screen t
  indent-tabs-mode t
  require-final-newline t
- tramp-default-method "ssh"
- tramp-use-ssh-controlmaster-options nil
- auth-source-save-behavior nil)
+ tramp-use-connection-share nil)
 
 ;;; Custom exit
 (defalias 'yes-or-no-p 'y-or-n-p)
